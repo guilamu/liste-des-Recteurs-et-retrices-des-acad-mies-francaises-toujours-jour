@@ -7,27 +7,27 @@
     "telephone": "04 42 91 70 00",
     "email": "-",
     "url": "https://www.ac-aix-marseille.fr/",
-    "updated_at": "2026-12-12T00:14:50.297Z"
+    "updated_at": "2026-12-13T20:48:01.472Z"
   },
   {
     "academie": "Amiens",
     "genre": "M.",
     "nom": "Benoît Bonaimé",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=20+Boulevard+d'Alsace-Lorraine+80000+Amiens\" target=\"_blank\">📍</a>",
-    "telephone": "03 22 82 38 23",
+    "telephone": "0322823823",
     "email": "ce.rectorat@ac-amiens.fr",
     "url": "http://www.ac-amiens.fr/",
-    "updated_at": "2026-12-02T00:58:57.853Z"
+    "updated_at": "2026-12-13T20:48:02.131Z"
   },
   {
     "academie": "Besançon",
     "genre": "M.",
     "nom": "Pierre Moya",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=10+Rue+de+la+Convention+25000+Besan%C3%A7on\" target=\"_blank\">📍</a>",
-    "telephone": "03 81 65 47 00",
+    "telephone": "0381654700",
     "email": "-",
     "url": "http://www.ac-besancon.fr/",
-    "updated_at": "2026-11-19T15:06:25.249Z"
+    "updated_at": "2026-12-13T20:48:02.758Z"
   },
   {
     "academie": "Bordeaux",
@@ -37,7 +37,7 @@
     "telephone": "05 57 57 38 00",
     "email": "-",
     "url": "http://www.ac-bordeaux.fr/",
-    "updated_at": "2026-11-19T15:06:25.806Z"
+    "updated_at": "2026-12-13T20:48:03.425Z"
   },
   {
     "academie": "Clermont-Ferrand",
@@ -47,17 +47,17 @@
     "telephone": "04 73 99 30 00",
     "email": "-",
     "url": "http://www.ac-clermont.fr/",
-    "updated_at": "2026-11-19T15:06:26.359Z"
+    "updated_at": "2026-12-13T20:48:04.109Z"
   },
   {
     "academie": "Corse",
     "genre": "Mme",
     "nom": "Nathalie Mons",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=18+Boulevard+Pascal+Rossini+20000+Ajaccio\" target=\"_blank\">📍</a>",
-    "telephone": "04 95 50 33 33",
+    "telephone": "0495503333",
     "email": "-",
     "url": "http://www.ac-corse.fr/",
-    "updated_at": "2026-11-19T15:06:26.900Z"
+    "updated_at": "2026-12-13T20:48:04.801Z"
   },
   {
     "academie": "Créteil",
@@ -67,37 +67,37 @@
     "telephone": "01 57 02 60 00",
     "email": "-",
     "url": "https://www.ac-creteil.fr/",
-    "updated_at": "2026-11-19T15:06:27.432Z"
+    "updated_at": "2026-12-13T20:48:05.492Z"
   },
   {
     "academie": "Dijon",
     "genre": "Mme",
     "nom": "Mathilde Gollety",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=2+g+Rue+du+General+Delaborde+21000+Dijon\" target=\"_blank\">📍</a>",
-    "telephone": "03 80 44 84 00",
+    "telephone": "0380448400",
     "email": "-",
     "url": "http://www.ac-dijon.fr/",
-    "updated_at": "2026-11-19T15:06:27.964Z"
+    "updated_at": "2026-12-13T20:48:06.129Z"
   },
   {
     "academie": "Grenoble",
     "genre": "M.",
     "nom": "Philippe Dulbecco",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=7+Place+Bir+Hakeim+38000+Grenoble\" target=\"_blank\">📍</a>",
-    "telephone": "04 76 74 70 00",
+    "telephone": "0476747000",
     "email": "-",
     "url": "http://www.ac-grenoble.fr/",
-    "updated_at": "2026-11-19T15:06:28.518Z"
+    "updated_at": "2026-12-13T20:48:06.819Z"
   },
   {
     "academie": "Guadeloupe",
     "genre": "M.",
     "nom": "Gabriele Fioni",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Parc+d'Activit%C3%A9+Dothemare+97139+Les+Abymes\" target=\"_blank\">📍</a>",
-    "telephone": "0590 47 81 00",
+    "telephone": "0590478100",
     "email": "ce.rectorat@ac-guadeloupe.fr",
     "url": "http://www.ac-guadeloupe.fr/",
-    "updated_at": "2026-11-19T15:06:29.052Z"
+    "updated_at": "2026-12-13T20:48:07.500Z"
   },
   {
     "academie": "Guyane",
@@ -107,7 +107,7 @@
     "telephone": "05 94 25 58 58",
     "email": "-",
     "url": "http://www.ac-guyane.fr/",
-    "updated_at": "2026-11-19T15:06:29.588Z"
+    "updated_at": "2026-12-13T20:48:08.166Z"
   },
   {
     "academie": "La Réunion",
@@ -117,17 +117,17 @@
     "telephone": "02 62 48 10 10",
     "email": "-",
     "url": "http://www.ac-reunion.fr/",
-    "updated_at": "2026-11-19T15:06:30.142Z"
+    "updated_at": "2026-12-13T20:48:08.838Z"
   },
   {
     "academie": "Lille",
     "genre": "Mme",
     "nom": "Sophie Béjean",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=144+rue+de+Bavay+59000+Lille\" target=\"_blank\">📍</a>",
-    "telephone": "03 20 15 60 00",
+    "telephone": "0320156000",
     "email": "-",
     "url": "http://www.ac-lille.fr/",
-    "updated_at": "2026-11-19T15:06:30.668Z"
+    "updated_at": "2026-12-13T20:48:09.481Z"
   },
   {
     "academie": "Limoges",
@@ -137,7 +137,7 @@
     "telephone": "05 55 11 40 40",
     "email": "-",
     "url": "http://www.ac-limoges.fr/",
-    "updated_at": "2026-11-19T15:06:31.208Z"
+    "updated_at": "2026-12-13T20:48:10.154Z"
   },
   {
     "academie": "Lyon",
@@ -147,17 +147,17 @@
     "telephone": "04 72 80 60 60",
     "email": "-",
     "url": "http://www.ac-lyon.fr/",
-    "updated_at": "2026-11-19T15:06:31.756Z"
+    "updated_at": "2026-12-13T20:48:10.855Z"
   },
   {
     "academie": "Martinique",
     "genre": "Mme",
     "nom": "Cécile Laloux",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Terreville+97233+Sch%C5%93lcher\" target=\"_blank\">📍</a>",
-    "telephone": "0596 52 25 00",
+    "telephone": "0596522500",
     "email": "-",
     "url": "http://www.ac-martinique.fr/",
-    "updated_at": "2026-11-19T15:06:32.303Z"
+    "updated_at": "2026-12-13T20:48:11.510Z"
   },
   {
     "academie": "Mayotte",
@@ -167,7 +167,7 @@
     "telephone": "02 69 61 10 24",
     "email": "-",
     "url": "https://www.ac-mayotte.fr/",
-    "updated_at": "2026-11-19T15:06:32.877Z"
+    "updated_at": "2026-12-13T20:48:12.177Z"
   },
   {
     "academie": "Montpellier",
@@ -177,7 +177,7 @@
     "telephone": "04 67 91 47 00",
     "email": "-",
     "url": "http://www.ac-montpellier.fr/",
-    "updated_at": "2026-11-19T15:06:33.440Z"
+    "updated_at": "2026-12-13T20:48:12.866Z"
   },
   {
     "academie": "Nancy-Metz",
@@ -187,27 +187,27 @@
     "telephone": "03 83 86 20 20",
     "email": "-",
     "url": "http://www.ac-nancy-metz.fr/",
-    "updated_at": "2026-11-19T15:06:33.974Z"
+    "updated_at": "2026-12-13T20:48:13.529Z"
   },
   {
     "academie": "Nantes",
     "genre": "M.",
     "nom": "Raphaël Muller",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Chemin+de+la+Houssini%C3%A8re+44300+Nantes\" target=\"_blank\">📍</a>",
-    "telephone": "02 40 37 37 37",
+    "telephone": "0240373737",
     "email": "-",
     "url": "http://www.ac-nantes.fr/",
-    "updated_at": "2026-11-19T15:06:34.519Z"
+    "updated_at": "2026-12-13T20:48:14.173Z"
   },
   {
     "academie": "Nice",
     "genre": "M.",
     "nom": "Emmanuel Roux",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=53+Avenue+Cap+de+Croix+06100+Nice\" target=\"_blank\">📍</a>",
-    "telephone": "04 93 53 70 70",
+    "telephone": "0493537070",
     "email": "-",
     "url": "https://www.ac-nice.fr/",
-    "updated_at": "2026-11-19T15:06:35.065Z"
+    "updated_at": "2026-12-13T20:48:14.832Z"
   },
   {
     "academie": "Normandie",
@@ -217,7 +217,7 @@
     "telephone": "02 31 30 15 00",
     "email": "-",
     "url": "https://www.ac-normandie.fr/",
-    "updated_at": "2026-11-19T15:06:35.610Z"
+    "updated_at": "2026-12-13T20:48:15.481Z"
   },
   {
     "academie": "Nouvelle-Calédonie",
@@ -227,7 +227,7 @@
     "telephone": "00 687 26 61 00",
     "email": "-",
     "url": "https://www.ac-noumea.nc/",
-    "updated_at": "2026-11-19T15:06:36.128Z"
+    "updated_at": "2026-12-13T20:48:16.031Z"
   },
   {
     "academie": "Orléans-Tours",
@@ -237,7 +237,7 @@
     "telephone": "02 38 79 38 79",
     "email": "-",
     "url": "https://www.ac-orleans-tours.fr/",
-    "updated_at": "2026-11-19T15:06:36.658Z"
+    "updated_at": "2026-12-13T20:48:16.595Z"
   },
   {
     "academie": "Paris",
@@ -247,17 +247,17 @@
     "telephone": "01 44 62 40 40",
     "email": "-",
     "url": "https://www.ac-paris.fr/",
-    "updated_at": "2026-11-19T15:06:37.185Z"
+    "updated_at": "2026-12-13T20:48:17.149Z"
   },
   {
     "academie": "Poitiers",
     "genre": "M.",
     "nom": "Nicolas Castoldi",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=22+Rue+Guillaume+7+le+Troubadour+86000+Poitiers\" target=\"_blank\">📍</a>",
-    "telephone": "05 16 52 66 00",
+    "telephone": "0516526600",
     "email": "-",
     "url": "https://www.ac-poitiers.fr/",
-    "updated_at": "2026-11-19T15:06:37.713Z"
+    "updated_at": "2026-12-13T20:48:17.713Z"
   },
   {
     "academie": "Polynésie française",
@@ -267,7 +267,7 @@
     "telephone": "00 689 478400",
     "email": "-",
     "url": "https://www.ac-polynesie.pf/",
-    "updated_at": "2026-11-19T15:06:38.292Z"
+    "updated_at": "2026-12-13T20:48:18.393Z"
   },
   {
     "academie": "Reims",
@@ -277,27 +277,27 @@
     "telephone": "03 26 05 69 69",
     "email": "-",
     "url": "https://www.ac-reims.fr/",
-    "updated_at": "2026-11-19T15:06:38.888Z"
+    "updated_at": "2026-12-13T20:48:19.031Z"
   },
   {
     "academie": "Rennes",
     "genre": "Mme",
     "nom": "Nathalie Albert-Moretti",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=96+Rue+d'Antrain+35700+Rennes\" target=\"_blank\">📍</a>",
-    "telephone": "02 23 21 77 77",
+    "telephone": "0223217777",
     "email": "-",
     "url": "https://www.ac-rennes.fr/",
-    "updated_at": "2026-11-19T15:06:39.452Z"
+    "updated_at": "2026-12-13T20:48:19.679Z"
   },
   {
     "academie": "Saint-Pierre-et-Miquelon",
-    "genre": "M.",
-    "nom": "Jean-Pierre Tegon",
+    "genre": "Mme",
+    "nom": "Brigitte Carrère",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=BP+4239+97500+Saint-Pierre-et-Miquelon\" target=\"_blank\">📍</a>",
-    "telephone": "0508 41 04 60",
+    "telephone": "0508410460",
     "email": "ia@ac-spm.fr",
     "url": "https://www.ac-spm.fr/",
-    "updated_at": "2026-11-19T15:06:40.013Z"
+    "updated_at": "2026-12-13T20:48:20.334Z"
   },
   {
     "academie": "Strasbourg",
@@ -307,7 +307,7 @@
     "telephone": "03 88 23 37 23",
     "email": "-",
     "url": "https://www.ac-strasbourg.fr/",
-    "updated_at": "2026-11-19T15:06:40.591Z"
+    "updated_at": "2026-12-13T20:48:20.900Z"
   },
   {
     "academie": "Toulouse",
@@ -317,7 +317,7 @@
     "telephone": "05 61 17 70 00",
     "email": "-",
     "url": "https://www.ac-toulouse.fr/",
-    "updated_at": "2026-11-19T15:06:41.129Z"
+    "updated_at": "2026-12-13T20:48:21.580Z"
   },
   {
     "academie": "Versailles",
@@ -327,7 +327,7 @@
     "telephone": "01 30 83 44 44",
     "email": "-",
     "url": "https://www.ac-versailles.fr/",
-    "updated_at": "2026-11-19T15:06:41.684Z"
+    "updated_at": "2026-12-13T20:48:22.261Z"
   },
   {
     "academie": "Wallis-et-Futuna",
@@ -337,6 +337,6 @@
     "telephone": "00681 72 28 28",
     "email": "-",
     "url": "https://www.ac-wf.wf/",
-    "updated_at": "2026-11-19T15:06:42.218Z"
+    "updated_at": "2026-12-13T20:48:22.843Z"
   }
 ]
