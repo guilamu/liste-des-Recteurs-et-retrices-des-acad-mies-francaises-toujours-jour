@@ -1,13 +1,12 @@
 {
   "name": "recteurs-scraper",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "scrape": "node scraper.js",
     "build-history": "node build-history.js"
-  },
-  "dependencies": {
-    "cheerio": "^1.0.0",
-    "puppeteer-real-browser": "^1.4.4"
   }
 }

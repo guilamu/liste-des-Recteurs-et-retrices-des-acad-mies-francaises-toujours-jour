@@ -1,6 +1,6 @@
 # Liste des Recteurs et Rectrices des Académies Françaises 🇫🇷
 
-Une liste actualisée quotidiennement des recteurs et rectrices des académies françaises, générée automatiquement depuis le site du Ministère de l'Éducation nationale.
+Une liste actualisée quotidiennement des recteurs et rectrices des académies françaises, générée automatiquement depuis l'API ouverte de l'annuaire Service-Public.
 
 [Accéder à la liste](https://guilamu.github.io/liste-des-Recteurs-et-retrices-des-acad-mies-francaises-toujours-jour/)
 
@@ -25,8 +25,9 @@ Les données sont disponibles au format JSON dans le fichier [`recteurs.json`](.
 "adresse": "Place Lucien Paye 13100 Aix-en-Provence",
 "telephone": "04 42 91 70 00",
 "email": "-",
-"url": "https://www.education.gouv.fr/academie-d-aix-marseille-467830",
-"updated_at": "2025-11-20T12:46:39.758Z"
+"url": "https://www.ac-aix-marseille.fr/",
+"updated_at": "2026-12-27T12:46:39.758Z",
+"source_date": "2026-09-10T16:02:16+00:00"
 }
 ```
 ### Accès direct
@@ -39,19 +40,19 @@ https://raw.githubusercontent.com/guilamu/liste-des-Recteurs-et-retrices-des-aca
 
 Les données sont automatiquement mises à jour **tous les jours** grâce à GitHub Actions:
 
-- **Fréquence :** Quotidienne (chaque jour à midi UTC)
-- **Source :** Pages officielles du Ministère de l'Éducation nationale
-- **Processus :** Scraping automatisé avec vérification des changements
+- **Fréquence :** Quotidienne (le matin, avec parfois quelques heures de retard côté GitHub)
+- **Source :** [API de l'annuaire Service-Public](https://api-lannuaire.service-public.gouv.fr/) (DILA)
+- **Contrôle :** le run échoue si moins de 90 % des académies sont confirmées. Une fiche de l'annuaire plus ancienne que la donnée publiée ne la remplace pas.
 
 ## 📂 Structure du projet
 
 ```
 ├── recteurs.json # Liste des recteurs au format JSON
 ├── index.html # Tableau HTML des recteurs
-├── scraper.js # Script de scraping Node.js
+├── scraper.js # Script de mise à jour Node.js (sans dépendance)
 ├── .github/
 │ └── workflows/
-│ └── update.yml # Configuration GitHub Actions
+│ └── daily-scrape.yml # Configuration GitHub Actions
 ├── package.json # Dépendances Node.js
 └── README.md # Documentation
 ```
@@ -67,7 +68,8 @@ Pour chaque académie, les informations suivantes sont disponibles[web:31][web:3
 - **Adresse** : Adresse postale du rectorat
 - **Téléphone** : Numéro de téléphone standard
 - **Email** : Adresse électronique de contact (ou "-" si non disponible)
-- **Date de mise à jour** : Timestamp de la dernière vérification
+- **Date de mise à jour** (`updated_at`) : dernière fois où l'annuaire a confirmé la donnée
+- **Date de la source** (`source_date`) : dernière modification de la fiche dans l'annuaire
 
 ## 🤝 Contribution
 

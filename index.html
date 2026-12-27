@@ -388,16 +388,18 @@
             const updateText = document.querySelector('#last-update');
 
             // 1. Gestion de la date de mise à jour
-            if (data.length > 0 && data[0].updated_at) {
-                const rawDate = new Date(data[0].updated_at);
-                const formattedDate = rawDate.toLocaleDateString('fr-FR', {
+            // Les lignes non confirmées gardent leur ancienne date : on les compte à part.
+            const jours = data.map(r => (r.updated_at || '').slice(0, 10));
+            const dernier = jours.reduce((a, b) => (a > b ? a : b), '');
+            if (dernier) {
+                const formattedDate = new Date(dernier + 'T00:00:00').toLocaleDateString('fr-FR', {
                     weekday: 'long',
                     day: 'numeric',
                     month: 'long',
                     year: 'numeric'
                 });
-                const finalDate = formattedDate.charAt(0).toUpperCase() + formattedDate.slice(1);
-                updateText.innerText = `Mise à jour quotidienne automatique (Dernière exécution : ${finalDate})`;
+                const confirmees = jours.filter(j => j === dernier).length;
+                updateText.innerText = `Mise à jour quotidienne automatique (Dernière vérification : ${formattedDate}, ${confirmees}/${data.length} académies confirmées)`;
             } else {
                 updateText.innerText = "Mise à jour quotidienne automatique.";
             }
