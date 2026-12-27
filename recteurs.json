@@ -3,101 +3,111 @@
     "academie": "Aix-Marseille",
     "genre": "M.",
     "nom": "Benoît Delaunay",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Place+Lucien+Paye+13100+Aix-en-Provence\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Place+Lucien-Paye+13100+Aix-en-Provence\" target=\"_blank\">📍</a>",
     "telephone": "04 42 91 70 00",
-    "email": "-",
+    "email": "rectorat@ac-aix-marseille.fr",
     "url": "https://www.ac-aix-marseille.fr/",
-    "updated_at": "2026-12-24T13:07:35.502Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T16:02:16+00:00"
   },
   {
     "academie": "Amiens",
     "genre": "M.",
     "nom": "Benoît Bonaimé",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=20+Boulevard+d'Alsace-Lorraine+80000+Amiens\" target=\"_blank\">📍</a>",
-    "telephone": "0322823823",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=20+boulevard+d%E2%80%99Alsace-Lorraine+80000+Amiens\" target=\"_blank\">📍</a>",
+    "telephone": "03 22 82 38 23",
     "email": "ce.rectorat@ac-amiens.fr",
-    "url": "http://www.ac-amiens.fr/",
-    "updated_at": "2026-12-13T20:48:02.131Z"
+    "url": "https://www.ac-amiens.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:59:17+00:00"
   },
   {
     "academie": "Besançon",
     "genre": "M.",
     "nom": "Pierre Moya",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=10+Rue+de+la+Convention+25000+Besan%C3%A7on\" target=\"_blank\">📍</a>",
-    "telephone": "0381654700",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=10+rue+de+la+Convention+25000+Besan%C3%A7on\" target=\"_blank\">📍</a>",
+    "telephone": "03 81 65 47 00",
     "email": "-",
-    "url": "http://www.ac-besancon.fr/",
-    "updated_at": "2026-12-13T20:48:02.758Z"
+    "url": "https://www.ac-besancon.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:57:40+00:00"
   },
   {
     "academie": "Bordeaux",
     "genre": "M.",
     "nom": "Jean-Marc Huart",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=5+Rue+Joseph+de+Carayon+Latour+33000+Bordeaux\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=5+rue+Joseph-de-Carayon-Latour+33300+Bordeaux\" target=\"_blank\">📍</a>",
     "telephone": "05 57 57 38 00",
     "email": "-",
-    "url": "http://www.ac-bordeaux.fr/",
-    "updated_at": "2026-12-13T20:48:03.425Z"
+    "url": "https://www.ac-bordeaux.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:55:48+00:00"
   },
   {
     "academie": "Clermont-Ferrand",
     "genre": "Mme",
     "nom": "Virginie Dupont",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=3+Avenue+Vercing%C3%A9torix+63000+Clermont-Ferrand\" target=\"_blank\">📍</a>",
-    "telephone": "04 73 99 30 00",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=3+avenue+Vercing%C3%A9torix+63000+Clermont-Ferrand\" target=\"_blank\">📍</a>",
+    "telephone": "04 43 57 21 00",
     "email": "-",
-    "url": "http://www.ac-clermont.fr/",
-    "updated_at": "2026-12-13T20:48:04.109Z"
+    "url": "https://www.ac-clermont.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:52:58+00:00"
   },
   {
     "academie": "Corse",
     "genre": "Mme",
     "nom": "Nathalie Mons",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=18+Boulevard+Pascal+Rossini+20000+Ajaccio\" target=\"_blank\">📍</a>",
-    "telephone": "0495503333",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Boulevard+Pascal-Rossini+20090+Ajaccio\" target=\"_blank\">📍</a>",
+    "telephone": "04 95 50 33 33",
     "email": "-",
-    "url": "http://www.ac-corse.fr/",
-    "updated_at": "2026-12-13T20:48:04.801Z"
+    "url": "https://www.ac-corse.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:50:40+00:00"
   },
   {
     "academie": "Créteil",
     "genre": "M.",
     "nom": "Jean-François Chanet",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=4+Rue+Georges+Enesco+94000+Cr%C3%A9teil\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=21+Rue+Julie+Victoire+Daubi%C3%A9+94000+Cr%C3%A9teil\" target=\"_blank\">📍</a>",
     "telephone": "01 57 02 60 00",
     "email": "-",
     "url": "https://www.ac-creteil.fr/",
-    "updated_at": "2026-12-13T20:48:05.492Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:46:44+00:00"
   },
   {
     "academie": "Dijon",
     "genre": "Mme",
     "nom": "Mathilde Gollety",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=2+g+Rue+du+General+Delaborde+21000+Dijon\" target=\"_blank\">📍</a>",
-    "telephone": "0380448400",
-    "email": "-",
-    "url": "http://www.ac-dijon.fr/",
-    "updated_at": "2026-12-13T20:48:06.129Z"
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=2+G+rue+du+G%C3%A9n%C3%A9ral-Delaborde+21000+Dijon\" target=\"_blank\">📍</a>",
+    "telephone": "03 80 44 84 00",
+    "email": "ce.sg@ac-dijon.fr",
+    "url": "https://www.ac-dijon.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:44:04+00:00"
   },
   {
     "academie": "Grenoble",
     "genre": "M.",
     "nom": "Philippe Dulbecco",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=7+Place+Bir+Hakeim+38000+Grenoble\" target=\"_blank\">📍</a>",
-    "telephone": "0476747000",
-    "email": "-",
-    "url": "http://www.ac-grenoble.fr/",
-    "updated_at": "2026-12-13T20:48:06.819Z"
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=7+place+Bir-Hakeim+38000+Grenoble\" target=\"_blank\">📍</a>",
+    "telephone": "04 76 74 70 00",
+    "email": "ce.rectorat@ac-grenoble.fr",
+    "url": "https://www1.ac-grenoble.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:42:14+00:00"
   },
   {
     "academie": "Guadeloupe",
     "genre": "M.",
     "nom": "Gabriele Fioni",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Parc+d'Activit%C3%A9+Dothemare+97139+Les+Abymes\" target=\"_blank\">📍</a>",
-    "telephone": "0590478100",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=ZAC+de+Doth%C3%A9mare+97139+Les+Abymes\" target=\"_blank\">📍</a>",
+    "telephone": "05 90 47 81 00",
     "email": "ce.rectorat@ac-guadeloupe.fr",
-    "url": "http://www.ac-guadeloupe.fr/",
-    "updated_at": "2026-12-13T20:48:07.500Z"
+    "url": "https://www.ac-guadeloupe.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:40:25+00:00"
   },
   {
     "academie": "Guyane",
@@ -105,189 +115,208 @@
     "nom": "Guillaume Gellé",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Route+de+Baduel+97300+Cayenne\" target=\"_blank\">📍</a>",
     "telephone": "05 94 25 58 58",
-    "email": "-",
-    "url": "http://www.ac-guyane.fr/",
-    "updated_at": "2026-12-13T20:48:08.166Z"
+    "email": "recteur@ac-guyane.fr",
+    "url": "https://www.ac-guyane.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:38:24+00:00"
   },
   {
     "academie": "La Réunion",
     "genre": "M.",
     "nom": "Rostane Mehdi",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=24+Avenue+Georges+Brassens+97400+Saint-Denis\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=24+avenue+Georges-Brassens+97400+Saint-Denis\" target=\"_blank\">📍</a>",
     "telephone": "02 62 48 10 10",
-    "email": "-",
-    "url": "http://www.ac-reunion.fr/",
-    "updated_at": "2026-12-13T20:48:08.838Z"
+    "email": "academie-reunion@ac-reunion.fr",
+    "url": "https://www.ac-reunion.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:37:06+00:00"
   },
   {
     "academie": "Lille",
     "genre": "Mme",
     "nom": "Sophie Béjean",
     "adresse": "<a href=\"https://www.openstreetmap.org/search?query=144+rue+de+Bavay+59000+Lille\" target=\"_blank\">📍</a>",
-    "telephone": "0320156000",
+    "telephone": "03 20 15 60 00",
     "email": "-",
-    "url": "http://www.ac-lille.fr/",
-    "updated_at": "2026-12-13T20:48:09.481Z"
+    "url": "https://www1.ac-lille.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:33:49+00:00"
   },
   {
     "academie": "Limoges",
     "genre": "Mme",
     "nom": "Valérie Baglin-Le Goff",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=13+Rue+Fran%C3%A7ois+Ch%C3%A9nieux+87000+Limoges\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=101+bis+avenue+Monjovis+87000+Limoges\" target=\"_blank\">📍</a>",
     "telephone": "05 55 11 40 40",
-    "email": "-",
-    "url": "http://www.ac-limoges.fr/",
-    "updated_at": "2026-12-13T20:48:10.154Z"
+    "email": "ce.rectorat@ac-limoges.fr",
+    "url": "https://www.ac-limoges.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:29:26+00:00"
   },
   {
     "academie": "Lyon",
     "genre": "Mme",
     "nom": "Anne Bisagni-Faure",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=92+Rue+de+Marseille+69007+Lyon\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=92+rue+de+Marseille+69007+Lyon\" target=\"_blank\">📍</a>",
     "telephone": "04 72 80 60 60",
     "email": "-",
-    "url": "http://www.ac-lyon.fr/",
-    "updated_at": "2026-12-13T20:48:10.855Z"
+    "url": "https://www.ac-lyon.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:27:16+00:00"
   },
   {
     "academie": "Martinique",
     "genre": "Mme",
     "nom": "Cécile Laloux",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Terreville+97233+Sch%C5%93lcher\" target=\"_blank\">📍</a>",
-    "telephone": "0596522500",
-    "email": "-",
-    "url": "http://www.ac-martinique.fr/",
-    "updated_at": "2026-12-13T20:48:11.510Z"
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=97279+Schoelcher\" target=\"_blank\">📍</a>",
+    "telephone": "05 96 52 25 00",
+    "email": "ce.rectorat@ac-martinique.fr",
+    "url": "https://www.ac-martinique.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:24:28+00:00"
   },
   {
     "academie": "Mayotte",
     "genre": "Mme",
     "nom": "Valérie Debuchy",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=BP+76+97600+Mayotte\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Rue+Sarahangu%C3%A9+97600+Mamoudzou\" target=\"_blank\">📍</a>",
     "telephone": "02 69 61 10 24",
     "email": "-",
-    "url": "https://www.ac-mayotte.fr/",
-    "updated_at": "2026-12-13T20:48:12.177Z"
+    "url": "https://www.ac-mayotte.fr",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:20:58+00:00"
   },
   {
     "academie": "Montpellier",
     "genre": "Mme",
     "nom": "Carole Drucker-Godard",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=31+Rue+de+l'Universit%C3%A9+34000+Montpellier\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=31+rue+de+l'Universit%C3%A9+34000+Montpellier\" target=\"_blank\">📍</a>",
     "telephone": "04 67 91 47 00",
     "email": "-",
-    "url": "http://www.ac-montpellier.fr/",
-    "updated_at": "2026-12-13T20:48:12.866Z"
+    "url": "https://www.ac-montpellier.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-29T18:23:12+00:00"
   },
   {
     "academie": "Nancy-Metz",
     "genre": "M.",
     "nom": "Pierre-François Mourier",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=9+rue+des+Brice-+Rond-point+Marguerite+CS+30013+54035+Nancy+Cedex\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=9+rue+des+Brice+54000+Nancy\" target=\"_blank\">📍</a>",
     "telephone": "03 83 86 20 20",
     "email": "-",
-    "url": "http://www.ac-nancy-metz.fr/",
-    "updated_at": "2026-12-13T20:48:13.529Z"
+    "url": "https://www.ac-nancy-metz.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:15:19+00:00"
   },
   {
     "academie": "Nantes",
     "genre": "M.",
     "nom": "Raphaël Muller",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Chemin+de+la+Houssini%C3%A8re+44300+Nantes\" target=\"_blank\">📍</a>",
-    "telephone": "0240373737",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=4+rue+de+la+Houssini%C3%A8re+44300+Nantes\" target=\"_blank\">📍</a>",
+    "telephone": "02 40 37 37 37",
     "email": "-",
-    "url": "http://www.ac-nantes.fr/",
-    "updated_at": "2026-12-13T20:48:14.173Z"
+    "url": "https://www.ac-nantes.fr/",
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:10:36+00:00"
   },
   {
     "academie": "Nice",
     "genre": "M.",
     "nom": "Emmanuel Roux",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=53+Avenue+Cap+de+Croix+06100+Nice\" target=\"_blank\">📍</a>",
-    "telephone": "0493537070",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=53+avenue+Cap-de-Croix+06000+Nice\" target=\"_blank\">📍</a>",
+    "telephone": "04 93 53 70 70",
     "email": "-",
     "url": "https://www.ac-nice.fr/",
-    "updated_at": "2026-12-13T20:48:14.832Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:06:58+00:00"
   },
   {
     "academie": "Normandie",
     "genre": "Mme",
     "nom": "Natacha Chicot",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=168+Rue+Caponi%C3%A8re+14000+Caen\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=168+rue+Caponi%C3%A8re+14000+Caen\" target=\"_blank\">📍</a>",
     "telephone": "02 31 30 15 00",
     "email": "-",
     "url": "https://www.ac-normandie.fr/",
-    "updated_at": "2026-12-13T20:48:15.481Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T15:04:56+00:00"
   },
   {
     "academie": "Nouvelle-Calédonie",
     "genre": "M.",
     "nom": "Didier Vin-Datiche",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=BP+G+4+98848+Noum%C3%A9a+Cedex\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=1+avenue+des+Fr%C3%A8res+Carcopino+98800+Noum%C3%A9a\" target=\"_blank\">📍</a>",
     "telephone": "00 687 26 61 00",
     "email": "-",
     "url": "https://www.ac-noumea.nc/",
-    "updated_at": "2026-12-13T20:48:16.031Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-11-20T14:59:59+00:00"
   },
   {
     "academie": "Orléans-Tours",
     "genre": "M.",
     "nom": "Jean-Philippe Agresti",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=21+Rue+Saint+Etienne+45000+Orl%C3%A9ans\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=21+rue+Saint-%C3%89tienne+45000+Orl%C3%A9ans\" target=\"_blank\">📍</a>",
     "telephone": "02 38 79 38 79",
-    "email": "-",
+    "email": "ce.rectorat@ac-orleans-tours.fr",
     "url": "https://www.ac-orleans-tours.fr/",
-    "updated_at": "2026-12-13T20:48:16.595Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T14:40:29+00:00"
   },
   {
     "academie": "Paris",
     "genre": "Mme",
     "nom": "Julie Benetti",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=12+Boulevard+d'Indochine+75019+Paris\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=12+boulevard+d'Indochine+75019+Paris\" target=\"_blank\">📍</a>",
     "telephone": "01 44 62 40 40",
-    "email": "-",
+    "email": "ce.contact@ac-paris.fr",
     "url": "https://www.ac-paris.fr/",
-    "updated_at": "2026-12-13T20:48:17.149Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-06-03T09:49:38+00:00"
   },
   {
     "academie": "Poitiers",
     "genre": "M.",
     "nom": "Nicolas Castoldi",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=22+Rue+Guillaume+7+le+Troubadour+86000+Poitiers\" target=\"_blank\">📍</a>",
-    "telephone": "0516526600",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=22+rue+Guillaume-VII-le-Troubadour+86000+Poitiers\" target=\"_blank\">📍</a>",
+    "telephone": "05 16 52 66 00",
     "email": "-",
     "url": "https://www.ac-poitiers.fr/",
-    "updated_at": "2026-12-13T20:48:17.713Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T14:59:55+00:00"
   },
   {
     "academie": "Polynésie française",
     "genre": "M.",
     "nom": "André Canvel",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=25+avenue+Pierre+Loti+BP+1632+98713+Papeete+-+Tahiti\" target=\"_blank\">📍</a>",
-    "telephone": "00 689 478400",
-    "email": "-",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=25+Avenue+Pierre+Loti+Titioro+98735+Papeete\" target=\"_blank\">📍</a>",
+    "telephone": "+689 40 47 84 00",
+    "email": "accueil@ac-polynesie.pf",
     "url": "https://www.ac-polynesie.pf/",
-    "updated_at": "2026-12-13T20:48:18.393Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-10-26T13:58:08+00:00"
   },
   {
     "academie": "Reims",
     "genre": "M.",
     "nom": "Vincent Stanek",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=1+Rue+Navier+51100+Reims\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=1+rue+Navier+51100+Reims\" target=\"_blank\">📍</a>",
     "telephone": "03 26 05 69 69",
-    "email": "-",
+    "email": "ce.recteur@ac-reims.fr",
     "url": "https://www.ac-reims.fr/",
-    "updated_at": "2026-12-13T20:48:19.031Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T14:56:57+00:00"
   },
   {
     "academie": "Rennes",
     "genre": "Mme",
     "nom": "Nathalie Albert-Moretti",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=96+Rue+d'Antrain+35700+Rennes\" target=\"_blank\">📍</a>",
-    "telephone": "0223217777",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=96+rue+d'Antrain+35000+Rennes\" target=\"_blank\">📍</a>",
+    "telephone": "02 23 21 77 77",
     "email": "-",
     "url": "https://www.ac-rennes.fr/",
-    "updated_at": "2026-12-13T20:48:19.679Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T14:55:24+00:00"
   },
   {
     "academie": "Saint-Pierre-et-Miquelon",
@@ -303,40 +332,44 @@
     "academie": "Strasbourg",
     "genre": "M.",
     "nom": "Olivier Klein",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=6+Rue+de+la+Toussaint+67000+Strasbourg\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=6+rue+de+la+Toussaint+67000+Strasbourg\" target=\"_blank\">📍</a>",
     "telephone": "03 88 23 37 23",
     "email": "-",
     "url": "https://www.ac-strasbourg.fr/",
-    "updated_at": "2026-12-13T20:48:20.900Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-10-14T16:33:26+00:00"
   },
   {
     "academie": "Toulouse",
     "genre": "M.",
     "nom": "Karim Benmiloud",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=75+Rue+Saint+Roch+31400+Toulouse\" target=\"_blank\">📍</a>",
-    "telephone": "05 61 17 70 00",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=75+rue+Saint-Roch+31400+Toulouse\" target=\"_blank\">📍</a>",
+    "telephone": "05 36 25 70 00",
     "email": "-",
     "url": "https://www.ac-toulouse.fr/",
-    "updated_at": "2026-12-13T20:48:21.580Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T14:51:07+00:00"
   },
   {
     "academie": "Versailles",
     "genre": "M.",
     "nom": "Étienne Champion",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=3+Boulevard+de+Lesseps+78000+Versailles\" target=\"_blank\">📍</a>",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=3+boulevard+de+Lesseps+78000+Versailles\" target=\"_blank\">📍</a>",
     "telephone": "01 30 83 44 44",
-    "email": "-",
+    "email": "ce.rectorat@ac-versailles.fr",
     "url": "https://www.ac-versailles.fr/",
-    "updated_at": "2026-12-13T20:48:22.261Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-09-10T14:29:26+00:00"
   },
   {
     "academie": "Wallis-et-Futuna",
     "genre": "Mme",
     "nom": "Régine Vigier",
-    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Mata+Utu+98609+Wallis+et+Futuna\" target=\"_blank\">📍</a>",
-    "telephone": "00681 72 28 28",
-    "email": "-",
+    "adresse": "<a href=\"https://www.openstreetmap.org/search?query=Mata'Utu+98600+Uv%C3%A9a+-+Wallis-et-Futuna\" target=\"_blank\">📍</a>",
+    "telephone": "+681 72 28 28",
+    "email": "courrier@ac-wf.wf",
     "url": "https://www.ac-wf.wf/",
-    "updated_at": "2026-12-13T20:48:22.843Z"
+    "updated_at": "2026-12-27T14:12:39.556Z",
+    "source_date": "2026-11-20T14:46:45+00:00"
   }
 ]
