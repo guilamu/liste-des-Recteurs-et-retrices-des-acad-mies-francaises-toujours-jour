@@ -1,0 +1,65 @@
+name: Test des proxys
+
+# Lancement manuel uniquement. Ne scrape rien, ne commite rien.
+# Le dépôt est public : les adresses IP sont masquées dans les logs.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test:
+    name: Proxy ${{ matrix.nom }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { nom: Windows, prefixe: PROXY_WIN }
+          - { nom: Debian, prefixe: PROXY_DEBIAN }
+    steps:
+      - name: Tester DNS, port 22, SSH, tunnel et site cible
+        env:
+          HOTE: ${{ secrets[format('{0}_HOST', matrix.prefixe)] }}
+          UTILISATEUR: ${{ secrets[format('{0}_USER', matrix.prefixe)] }}
+          CLE: ${{ secrets[format('{0}_KEY', matrix.prefixe)] }}
+        run: |
+          set -u
+          masquer() { sed -E 's/([0-9]{1,3}\.){3}[0-9]{1,3}/[ip]/g; s/([0-9a-fA-F]{0,4}:){3,}[0-9a-fA-F]{0,4}/[ip]/g'; }
+          bilan() { echo "$1"; echo "$1" >> "$GITHUB_STEP_SUMMARY"; }
+          echec() { bilan "❌ $1"; exit 1; }
+
+          for v in HOTE UTILISATEUR CLE; do
+            [ -n "${!v}" ] || echec "Secret manquant ou vide : $v"
+          done
+
+          getent ahosts "$HOTE" >/dev/null || echec "DNS : le nom d'hôte ne se résout pas"
+          bilan "✅ DNS / adresse valide"
+
+          timeout 15 bash -c 'exec 3<>"/dev/tcp/$1/22"' _ "$HOTE" 2>/dev/null \
+            || echec "Port 22 injoignable : machine éteinte, IP changée, pare-feu ou redirection de port"
+          bilan "✅ Port 22 ouvert"
+
+          umask 077
+          printf '%s\n' "$CLE" > "$RUNNER_TEMP/cle"
+          ssh-keygen -y -P '' -f "$RUNNER_TEMP/cle" >/dev/null 2>&1 \
+            || echec "Clé privée illisible : secret tronqué ou protégé par une phrase secrète"
+
+          if ! ssh -o BatchMode=yes -o StrictHostKeyChecking=no -o ConnectTimeout=15 \
+                   -o ExitOnForwardFailure=yes -i "$RUNNER_TEMP/cle" \
+                   -D 1080 -N -f "$UTILISATEUR@$HOTE" 2> "$RUNNER_TEMP/ssh.log"; then
+            masquer < "$RUNNER_TEMP/ssh.log"
+            echec "Connexion SSH refusée (message ci-dessus dans le log)"
+          fi
+          bilan "✅ Authentification SSH"
+
+          code=$(curl --socks5-hostname localhost:1080 -s -o /dev/null -w '%{http_code}' --max-time 15 https://example.com || true)
+          [ "$code" = 200 ] || echec "Tunnel monté mais sans accès Internet (HTTP $code)"
+          bilan "✅ Tunnel SOCKS5 : Internet accessible"
+
+          # Un 403 ici n'accuse pas forcément l'IP : curl ne résout pas le challenge Cloudflare.
+          code=$(curl --socks5-hostname localhost:1080 -s -D "$RUNNER_TEMP/entetes" -o /dev/null -w '%{http_code}' --max-time 20 \
+            https://www.education.gouv.fr/academie-d-amiens-467833 || true)
+          cf=$(grep -i '^cf-mitigated:' "$RUNNER_TEMP/entetes" 2>/dev/null | tr -d '\r' || true)
+          bilan "ℹ️ education.gouv.fr : HTTP $code ${cf:-(pas de challenge Cloudflare signalé)}"
